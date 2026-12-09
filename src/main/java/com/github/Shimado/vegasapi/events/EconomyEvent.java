@@ -16,8 +16,6 @@ import java.util.UUID;
  * <p>
  * <b>Processing notes:</b>
  * <ul>
- *     <li>The value set via {@link #setMoney(double)} is applied
- *     <b>always</b>, even if the event is cancelled.</li>
  *     <li>The value set via {@link #setEnoughMoney(boolean)} is taken into account
  *     <b>only if the event is cancelled</b> ({@link #isCancelled()} == {@code true}).
  *     If the event is not cancelled, this flag is ignored.</li>
@@ -73,8 +71,6 @@ public class EconomyEvent extends Event implements Cancellable {
 
     /**
      * Sets the transaction amount.
-     * <p>
-     * The new value is applied <b>regardless of whether the event is cancelled or not</b>.
      *
      * @param money the new transaction amount
      */
